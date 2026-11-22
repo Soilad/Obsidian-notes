@@ -1,0 +1,8 @@
+- review of limits
+- convergence of sequence and series
+- interval extrema
+- level curves
+- limit and continuity
+- increment estimation
+- beta and gamma functions
+- shell method

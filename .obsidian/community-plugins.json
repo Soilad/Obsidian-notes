@@ -23,5 +23,6 @@
   "obsidian-relative-line-numbers",
   "vim-commands",
   "disable-tabs",
-  "ribbon-hider"
+  "ribbon-hider",
+  "obsidian-hider"
 ]

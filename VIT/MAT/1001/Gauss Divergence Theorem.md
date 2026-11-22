@@ -1,6 +1,6 @@
 ---
 topic:
-date: "2026-11-19"
+date: 2026-11-19
 course:
 tags:
   - formula

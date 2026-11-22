@@ -21,6 +21,7 @@ tags:
 - $-\vec\nabla f$ points in the direction of steepest decrease of $f$.
 - At a local maximum or minimum, $\vec\nabla f = \vec 0$.
 - For a unit vector $\hat n$, $\vec\nabla f \cdot \hat n$ is the rate of change of $f$ in the direction of $\hat n$ (the directional derivative).
+- $\vec{n}$ is from the point of the slope btw
 # Uses
 - Finding the direction of steepest increase or decrease of a function at a point.
 - Recovering a potential $\phi$ from a conservative field $\vec F = \vec\nabla\phi$.
