@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "032e8252d54d38f9",
+            "id": "f613216c47991606",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VIT/MAT/1001/Chain Rule.md",
+                "file": "file:/home/soilad/Downloads/gdscript-structs-553719c3826642ae380bebf0e3e830ac9f481a10/README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Chain Rule"
+              "title": "README"
             }
           }
         ]
@@ -129,8 +129,8 @@
             "state": {
               "type": "review-queue-list-view",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "review-queue-list-view"
+              "icon": "SpacedRepIcon",
+              "title": "Notes Review Queue"
             }
           },
           {
@@ -255,8 +255,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 397.046875,
-    "collapsed": true
+    "width": 397.046875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -275,8 +274,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "032e8252d54d38f9",
+  "active": "06015ac6025c9c3a",
   "lastOpenFiles": [
+    "file:/home/soilad/Downloads/gdscript-structs-553719c3826642ae380bebf0e3e830ac9f481a10/README.md",
+    "VIT/ENG/1002/Letter Writing.md",
+    "VIT/MAT/1001/Integration of e^x sinx and e^x cosx.md",
+    "copilot/copilot-conversations/agent__add_the_formula_for_$e^xsinx$_and_$e^xcosx$_integration_in_VITMAT1001@20261124_135253.md",
+    "VIT/ENG/1002/Sample FAT Paper.md",
+    "VIT/MAT/1001/Green's Theorem.md",
+    "VIT/ENG/1002/Sample FAT Paper.md.tmp.1856196.1f753fee25f6",
+    "copilot/copilot-conversations/agent__make_a_sample_question_paper_for_VITENG1002_with_VITENG1002PYQs_as@20261124_123810.md",
+    "VIT/MAT/1001/Green's Theorem.md.tmp.1374572.d64f74e31360",
+    "copilot/copilot-conversations/agent__update_Green's_Theorem_to_specify_the_tangential_and_flux_form@20261123_183245.md",
+    "VIT/MAT/1001/Gauss Divergence Theorem.md",
+    "VIT/MAT/1001/Chain Rule.md",
     "VIT/MAT/1001/Practice FAT Paper 2.md",
     "VIT/MAT/1001/Practice FAT Paper 2.md.tmp.103994.edb6a43d70a3",
     "VIT/MAT/1001/Practice FAT Paper.md",
@@ -288,31 +299,19 @@
     "12thNotes/Physics/Electromagnetism/Magnetism/Electromagnetic Waves.md",
     "VIT/MAT/1001/Fourier Series.md.tmp.604133.2e218f243f29",
     "copilot/copilot-conversations/agent__caveman_make_a_note_on_fourier_formula_in_VITMAT1001_with@20261122_160237.md",
-    "VIT/MAT/1001/Green's Theorem.md",
-    "VIT/MAT/1001/Gauss Divergence Theorem.md",
     "copilot/copilot-conversations/agent__make_notes_for_hessian_matrix_and_second_derivative_test_with@20261122_124038.md",
     "VIT/MAT/1001/Deleted syllabus.md.tmp.464415.97ce19a7fe3c",
     "VIT/MAT/1001/Practice FAT Paper.md.tmp.464415.a29dfc8d7e69",
     "VIT/MAT/1001/Practice FAT Paper.md.tmp.464415.7a92b1442c6e",
     "VIT/MAT/1001/Second Derivative Test.md",
     "VIT/MAT/1001/Lagrange Multiplier.md",
-    "VIT/MAT/1001/Chain Rule.md",
     "VIT/MAT/1001/Hessian Matrix.md",
     "VIT/MAT/1001/Hessian Matrix.md.tmp.464415.7076b2078483",
     "VIT/MAT/1001/Second Derivative Test.md.tmp.464415.188f89e9f79c",
-    "VIT/MAT/1001/Hessian Matrix.md.tmp.464415.b9e3c510297a",
     "copilot/copilot-conversations/agent__make_notes_for_hessian_matrix_and_second_derivative_test_with@20261122_112110.md",
-    "VIT/MAT/1001/Practice FAT Paper.md.tmp.103994.20fe3cf467c3",
     "VIT/MAT/1001/Taylors series.md",
     "copilot/copilot-conversations/agent__give_me_a_practice_question_paper_for_maths_FAT_exam@20261121_213352.md",
     "copilot/copilot-conversations/agent__give_me_a_practice_question_paper_for_maths_FAT_exam@20261121_201624.md",
-    "VIT/MAT/1001/Jacobian.md",
-    "VIT/ETH/Josh Individual Project Report.md",
-    "VIT/ETH/Write Up.md",
-    "copilot/copilot-conversations/agent__generate_an_individual_project_report_for_Josh,_use_Individual_Project_Rep@20261121_120619.md",
-    "VIT/ECE/1002/Thevenin.md",
-    "copilot/copilot-conversations/Can_you_give_me_some_previous_year_questions_to_solve@20261118_174502.md",
-    "VIT/ECE/1002/Superposition Theorem.md",
     "Untitled 2.canvas",
     "Untitled.canvas",
     "Untitled 1.canvas",
