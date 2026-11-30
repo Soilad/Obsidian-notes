@@ -11,14 +11,15 @@
             "id": "c19208e2e9844ba9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "VIT/ECE/1002/Current Division.md",
-                "mode": "source",
-                "source": false
+                "aFile": "VIT/ENG/1002/Logical Fallacies.md",
+                "bFile": "VIT/ENG/1002/Logical Fallacies.md",
+                "aRef": "HEAD",
+                "bRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Current Division"
+              "icon": "diff",
+              "title": "Diff: Logical Fallacies  (Index)"
             }
           }
         ]
@@ -266,7 +267,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "263f5eee9d7ae62b",
+  "active": "c19208e2e9844ba9",
   "lastOpenFiles": [
     "VIT/ECE/1002/Current Division.md",
     "VIT/ECE/1002/Current Division.md.tmp.2414982.f5d39f8c2ac2",
