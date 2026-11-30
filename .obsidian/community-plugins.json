@@ -23,5 +23,6 @@
   "vim-commands",
   "disable-tabs",
   "ribbon-hider",
-  "obsidian-hider"
+  "obsidian-hider",
+  "obsidian-git"
 ]
