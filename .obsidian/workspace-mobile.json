@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VIT/ENG/1002/Memorandum.md",
-                "mode": "preview",
+                "file": "VIT/ECE/1002/Delta-Star.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Memorandum"
+              "title": "Delta-Star"
             }
           }
         ]
@@ -102,7 +102,7 @@
         }
       }
     ],
-    "currentTab": 1
+    "currentTab": 0
   },
   "right": {
     "id": "e39437f44e1e4050",
@@ -196,8 +196,10 @@
   },
   "active": "013d8341ad7e186c",
   "lastOpenFiles": [
-    "VIT/ENG/1002/Business Letter Types.md",
+    "VIT/ECE/1002/Delta-Star.md",
+    "VIT/ECE/1002/Diagrams/OpAmps.md",
     "VIT/ENG/1002/Memorandum.md",
+    "VIT/ENG/1002/Business Letter Types.md",
     "VIT/ENG/1002/ENG1002.md",
     "VIT/ENG/1002/Resume and CV.md",
     "VIT/ENG/1002/Presentations.md",
@@ -229,8 +231,6 @@
     "VIT/MAT/1001/Green's Theorem.md",
     "VIT/MAT/1001/Divergence Theorem.md",
     "VIT/ECE/1002/Superposition Theorem.md",
-    "copilot/copilot-conversations/agent__does_any_of_this_make_sense@20261118_232559.md",
-    "copilot/copilot-conversations/agent__caveman_give_practice_questions_from_module_4_for_VITMAT1001@20261118_185800.md",
-    "copilot/copilot-conversations/agent__can_u_make_a_theorem_template_like_Law_and_Formula@20261119_125832.md"
+    "copilot/copilot-conversations/agent__does_any_of_this_make_sense@20261118_232559.md"
   ]
 }
