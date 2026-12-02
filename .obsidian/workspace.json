@@ -8,18 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "c19208e2e9844ba9",
+            "id": "cb2d55c225d44e00",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": "VIT/ENG/1002/Logical Fallacies.md",
-                "bFile": "VIT/ENG/1002/Logical Fallacies.md",
-                "aRef": "HEAD",
-                "bRef": ""
+                "file": "VIT/PHY/1008/Sample PYQ - FAT 2.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: Logical Fallacies  (Index)"
+              "icon": "lucide-file",
+              "title": "Sample PYQ - FAT 2"
             }
           }
         ]
@@ -85,7 +84,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 263.990234375
+    "width": 271.4692497253418
   },
   "right": {
     "id": "2641ef614483e8b1",
@@ -94,7 +93,7 @@
       {
         "id": "7e437a398282ac74",
         "type": "tabs",
-        "dimension": 63.63636363636363,
+        "dimension": 44.919786096256686,
         "children": [
           {
             "id": "8773a3fd7f32127b",
@@ -125,24 +124,13 @@
               "icon": "spreadsheet",
               "title": "Advanced Tables"
             }
-          },
-          {
-            "id": "6633fca9b2e63869",
-            "type": "leaf",
-            "state": {
-              "type": "git-view",
-              "state": {},
-              "icon": "git-pull-request",
-              "title": "Source Control"
-            }
           }
-        ],
-        "currentTab": 3
+        ]
       },
       {
         "id": "9d929348ebaa7186",
         "type": "tabs",
-        "dimension": 36.36363636363637,
+        "dimension": 55.080213903743314,
         "children": [
           {
             "id": "efaa87ec2a420645",
@@ -242,13 +230,23 @@
               "icon": "lucide-git-fork",
               "title": "Graph view"
             }
+          },
+          {
+            "id": "6633fca9b2e63869",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "horizontal",
-    "width": 397.046875
+    "width": 450.3980712890625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -267,43 +265,44 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c19208e2e9844ba9",
+  "active": "8773a3fd7f32127b",
   "lastOpenFiles": [
-    "VIT/ECE/1002/Current Division.md",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.f5d39f8c2ac2",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.973030a17076",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.aa8d3025cca5",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.cd215a5e614b",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.518fa1da1837",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.20c6804500cd",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.068e1ff5efa3",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.9e35c1fb4931",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.7be3fb3d2221",
-    "VIT/ECE/1002/Current Division.md.tmp.2414982.61b29d29f9c6",
-    "copilot/copilot-conversations/agent__generate_note_on_current_division_formula@20261130_004133.md",
-    "Templates/ECE.md",
-    "VIT/CSE/1012/NumPy.md",
-    "copilot/copilot-conversations/agent__can_u_make_a_template_for_ece_stuff_with_circutikz@20261130_002257.md",
-    "VIT/CSE/1012/Unary Minus and Power.md",
-    "VIT/CSE/1012/Associativity.md",
-    "VIT/CSE/1012/Evaluating Expressions Step by Step.md",
-    "VIT/CSE/1012/Division Operators.md",
-    "VIT/CSE/1012/Logical Operator Precedence.md",
-    "VIT/CSE/1012/Comparison Chaining.md",
-    "VIT/CSE/1012/Flowcharts.md",
-    "VIT/CSE/1012/Operator Precedence.md",
-    "VIT/CSE/1012/CSE1012.md",
-    "VIT/ENG/1002/Resume and CV.md",
-    "VIT/ENG/1002/Cross-Cultural Communication.md",
-    "VIT/ENG/1002/Sample FAT Paper.md",
-    "file:/home/soilad/Downloads/gdscript-structs-553719c3826642ae380bebf0e3e830ac9f481a10/README.md",
-    "VIT/ENG/1002/Letter Writing.md",
-    "VIT/MAT/1001/Integration of e^x sinx and e^x cosx.md",
-    "copilot/copilot-conversations/agent__add_the_formula_for_$e^xsinx$_and_$e^xcosx$_integration_in_VITMAT1001@20261124_135253.md",
-    "VIT/MAT/1001/Green's Theorem.md",
-    "copilot/copilot-conversations/agent__make_a_sample_question_paper_for_VITENG1002_with_VITENG1002PYQs_as@20261124_123810.md",
-    "copilot/copilot-conversations/agent__update_Green's_Theorem_to_specify_the_tangential_and_flux_form@20261123_183245.md",
-    "VIT/MAT/1001/Gauss Divergence Theorem.md",
+    "VIT/PHY/1008/PYQ Formula Sheet.md.tmp.375339.7ffc0e9deea9",
+    "VIT/PHY/1008/PYQ Formula Sheet.md.tmp.375339.1041afb60c78",
+    "VIT/PHY/1008/PYQ Formula Sheet.md.tmp.375339.cd40bab40679",
+    "VIT/PHY/1008/PYQ Formula Sheet.md",
+    "VIT/PHY/1008/PYQ Formula Sheet.md.tmp.375339.a32407435753",
+    "copilot/copilot-conversations/agent__make_a_markdown_of_all_the_most_reoccuring_formulas_for@20261203_013036.md",
+    "VIT/PHY/1008/Magnetism/Magnetization.md.tmp.368002.345ff1b256d7",
+    "VIT/PHY/1008/Semiconductors/Electrical Conductivity.md.tmp.368002.c7636d477697",
+    "VIT/PHY/1008/Modern Physics/Particle in a line.md.tmp.368002.6080bdad5585",
+    "VIT/PHY/1008/Modern Physics/Particle in a box.md.tmp.368002.63f4ad2ff334",
+    "VIT/PHY/1008/Magnetism/Saturation Magnetization.md.tmp.368002.123dfb09dd65",
+    "VIT/PHY/1008/Semiconductors/Intrinsic Carrier Concentration.md.tmp.368002.54bc36404a69",
+    "VIT/PHY/1008/Magnetism/Hall Coefficient.md.tmp.368002.3d4192e24de7",
+    "VIT/PHY/1008/Sample PYQ - FAT 2.md",
+    "VIT/PHY/1008/Magnetism/Atomic Number Density.md",
+    "VIT/PHY/1008/Magnetism/Hall Coefficient.md",
+    "VIT/PHY/1008/Semiconductors/Solar Cell Efficiency.md",
+    "VIT/PHY/1008/Magnetism/Hall Voltage.md",
+    "VIT/PHY/1008/Semiconductors/Drift Velocity.md",
+    "VIT/PHY/1008/Semiconductors/Intrinsic Carrier Concentration.md",
+    "VIT/PHY/1008/Semiconductors/Mass Action Law.md",
+    "VIT/PHY/1008/Semiconductors/Effective Density of States.md",
+    "copilot/copilot-conversations/agent__make_my_notes_include_stuff_relevant_from_Sample_PYQ_-@20261203_011841.md",
+    "VIT/PHY/1008/Semiconductors/Intrinsic Fermi Level.md",
+    "VIT/PHY/1008/Semiconductors/Equilibrium Concentration.md",
+    "VIT/PHY/1008/Semiconductors/Energy Bands.md",
+    "VIT/PHY/1008/Semiconductors/Doping.md",
+    "VIT/PHY/1008/Semiconductors/Fermi Level.md",
+    "VIT/PHY/1008/Semiconductors/Electrical Conductivity.md",
+    "VIT/PHY/1008/Semiconductors/Built-in Potential.md",
+    "VIT/PHY/1008/Semiconductors/Thermal Voltage.md",
+    "VIT/PHY/1008/Modern Physics/Particle in a line.md",
+    "VIT/PHY/1008/Modern Physics/Particle in a box.md",
+    "VIT/PHY/1008/Modern Physics/Angular Momentum Quantization.md",
+    "VIT/PHY/1008/Modern Physics/Electron Accelerated Through Potential.md",
+    "VIT/PHY/1008/Sample PYQ - FAT.md",
     "Untitled 2.canvas",
     "Untitled.canvas",
     "Untitled 1.canvas",

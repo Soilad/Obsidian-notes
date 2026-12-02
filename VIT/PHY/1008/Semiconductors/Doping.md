@@ -20,3 +20,4 @@
 - At room temperature: few electron-hole pairs from broken covalent bonds.
 
 See [[Energy Bands]] and [[Fermi Level]].
+Effect on conductivity: [[Electrical Conductivity]], [[Mass Action Law]].
