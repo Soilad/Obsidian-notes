@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "VIT/ECE/1002/Delta-Star.md",
+                "file": "VIT/PHY/1008/PYQ Formula Sheet.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Delta-Star"
+              "title": "PYQ Formula Sheet"
             }
           }
         ]
@@ -181,6 +181,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -196,6 +197,7 @@
   },
   "active": "013d8341ad7e186c",
   "lastOpenFiles": [
+    "VIT/PHY/1008/PYQ Formula Sheet.md",
     "VIT/ECE/1002/Delta-Star.md",
     "VIT/ECE/1002/Diagrams/OpAmps.md",
     "VIT/ENG/1002/Memorandum.md",
@@ -230,7 +232,6 @@
     "VIT/MAT/1001/Line Integrals.md",
     "VIT/MAT/1001/Green's Theorem.md",
     "VIT/MAT/1001/Divergence Theorem.md",
-    "VIT/ECE/1002/Superposition Theorem.md",
-    "copilot/copilot-conversations/agent__does_any_of_this_make_sense@20261118_232559.md"
+    "VIT/ECE/1002/Superposition Theorem.md"
   ]
 }

@@ -17,25 +17,25 @@ tags:
 
 ## Ranking at a glance
 
-| Tier | Formula | ~Papers |
-| --- | --- | --- |
-| ★★★ | Particle in a box $E_n = \frac{n^2h^2}{8mL^2}$ | 35 |
-| ★★★ | $M = \chi H$, $B = \mu_0(H+M)$, $\mu_r = 1+\chi$ | 30 |
-| ★★★ | Newton's rings $D_n^2 = 4n\lambda R/\mu$ | 27 |
-| ★★★ | de Broglie $\lambda = h/\sqrt{2mK}$ | 24 |
-| ★★★ | Uncertainty $\Delta x\,\Delta p \ge \hbar/2$ | 21 |
-| ★★★ | Group velocity $v_g = v_p - \lambda\frac{dv_p}{d\lambda}$ | 21 |
-| ★★★ | Grating $(a+b)\sin\theta = n\lambda$ | 20 |
-| ★★★ | Conductivity $\sigma = e(n\mu_e + p\mu_h)$ | 20 |
-| ★★ | Thin film $2\mu t\cos r$ | 17 |
-| ★★ | Saturation magnetization $M_s = N n_B \mu_B$ | 16 |
-| ★★ | Hall effect $R_H = 1/ne$ | 14 |
-| ★★ | Probability in a box | 13 |
-| ★★ | Single slit $a\sin\theta = n\lambda$ | 13 |
-| ★★ | Thermistor / $n_i$ at two temperatures | 13 |
-| ★★ | Intrinsic concentration $n_i = \sqrt{N_cN_v}\,e^{-E_g/2kT}$ | 12 |
-| ★★ | YDSE fringe width $\beta = \lambda D/d$ | 12 |
-| ★ | Photon from box transition, Rayleigh criterion, intrinsic Fermi level, $n_0/p_0$ from $E_F$, solar cell, B–H curve, LED, grating resolving power, normalisation | 5–9 each |
+| Tier | Formula                                                                                                                                                         | ~Papers  |     |
+| ---- | --------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | --- |
+| ★★★  | Particle in a box $E_n = \frac{n^2h^2}{8mL^2}$                                                                                                                  | 35       |     |
+| ★★★  | $M = \chi H$, $B = \mu_0(H+M)$, $\mu_r = 1+\chi$                                                                                                                | 30       |     |
+| ★★★  | Newton's rings $D_n^2 = 4n\lambda R/\mu$                                                                                                                        | 27       |     |
+| ★★★  | de Broglie $\lambda = h/\sqrt{2mK}$                                                                                                                             | 24       |     |
+| ★★★  | Uncertainty $\Delta x\,\Delta p \ge \hbar/2$                                                                                                                    | 21       |     |
+| ★★★  | Group velocity $v_g = v_p - \lambda\frac{dv_p}{d\lambda}$                                                                                                       | 21       |     |
+| ★★★  | Grating $(a+b)\sin\theta = n\lambda$                                                                                                                            | 20       |     |
+| ★★★  | Conductivity $\sigma = e(n\mu_e + p\mu_h)$                                                                                                                      | 20       |     |
+| ★★   | Thin film $2\mu t\cos r$                                                                                                                                        | 17       |     |
+| ★★   | Saturation magnetization $M_s = N n_B \mu_B$                                                                                                                    | 16       |     |
+| ★★   | Hall effect $R_H = 1/ne$                                                                                                                                        | 14       |     |
+| ★★   | Probability in a box                                                                                                                                            | 13       |     |
+| ★★   | Single slit $a\sin\theta = n\lambda$                                                                                                                            | 13       |     |
+| ★★   | Thermistor / $n_i$ at two temperatures                                                                                                                          | 13       |     |
+| ★★   | Intrinsic concentration $n_i = \sqrt{N_cN_v}\,e^{-E_g/2kT}$                                                                                                     | 12       |     |
+| ★★   | YDSE fringe width $\beta = \lambda D/d$                                                                                                                         | 12       |     |
+| ★    | Photon from box transition, Rayleigh criterion, intrinsic Fermi level, $n_0/p_0$ from $E_F$, solar cell, B–H curve, LED, grating resolving power, normalisation | 5–9 each |     |
 
 ---
 
